@@ -5,7 +5,7 @@ A Drupal-powered marketing site — landing pages built from Drupal paragraphs
 filterable view, Drupal's menus, English and Spanish — on **Cloudflare
 Workers + Static Assets** through
 [`@opennextjs/cloudflare`](https://opennext.js.org/cloudflare), built from
-Vercel's [Drupal Marketing Site](https://vercel.com/templates/next.js/drupal-nextjs-marketing-site)
+Vercel's Drupal Marketing Site
 template, next-drupal's `example-marketing` (MIT — `apps/web/LICENSE`). It
 reads your Drupal site over JSON:API with [next-drupal](https://next-drupal.org).
 Every page is pre-rendered and kept in an **R2 bucket** that Terraform
